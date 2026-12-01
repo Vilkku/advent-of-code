@@ -1,0 +1,20 @@
+{
+  "name": "2026",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "typecheck": "bun check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
